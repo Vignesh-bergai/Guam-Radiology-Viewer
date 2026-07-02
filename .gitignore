@@ -63,3 +63,7 @@ tests/playwright-report/
 
 # Backup files
 *~
+*.pem
+*Zone.Identifier
+.env
+node_modules/
